@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 528,
-    "timeDay": 422,
-    "timeWeek": 538,
-    "timeMonth": 480,
-    "timeYear": 491,
+    "timeDay": 713,
+    "timeWeek": 561,
+    "timeMonth": 491,
+    "timeYear": 490,
     "dailyMinutesDown": {
       "2026-01-09": 33,
       "2026-03-02": 36,
@@ -34,10 +34,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 219,
-    "timeDay": 657,
-    "timeWeek": 312,
-    "timeMonth": 282,
-    "timeYear": 229,
+    "timeDay": 262,
+    "timeWeek": 310,
+    "timeMonth": 281,
+    "timeYear": 228,
     "dailyMinutesDown": {
       "2026-01-09": 33
     }
@@ -48,21 +48,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "test-ticket-ingest",
     "status": "up",
-    "uptime": "32.11%",
+    "uptime": "32.15%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.77%",
-    "time": 293,
-    "timeDay": 267,
-    "timeWeek": 275,
-    "timeMonth": 258,
+    "uptimeYear": "99.06%",
+    "time": 292,
+    "timeDay": 227,
+    "timeWeek": 270,
+    "timeMonth": 257,
     "timeYear": 213,
     "dailyMinutesDown": {
       "2026-01-01": 1006,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
       "2026-01-09": 33
     }
   }
