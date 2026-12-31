@@ -1,7 +1,7 @@
 url: $TEST_GET_TICKETS_URL
 status: up
 code: 200
-responseTime: 293
-lastUpdated: 2026-12-30T03:21:02.447Z
+responseTime: 289
+lastUpdated: 2026-12-31T03:30:41.802Z
 startTime: 2020-12-28T23:15:31.000Z
 generator: Upptime <https://github.com/upptime/upptime>
